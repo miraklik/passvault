@@ -1,0 +1,1 @@
+/usr/bin/clang -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/selfudf.dir/main.c.o CMakeFiles/selfudf.dir/crypto.c.o CMakeFiles/selfudf.dir/logger.c.o CMakeFiles/selfudf.dir/auth.c.o CMakeFiles/selfudf.dir/cli.c.o CMakeFiles/selfudf.dir/storage.c.o -o selfudf
